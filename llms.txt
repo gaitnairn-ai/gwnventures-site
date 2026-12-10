@@ -1,0 +1,49 @@
+# GWN Ventures
+
+> GWN Ventures LLC is Gait Nairn's company. It is home to GWN Consulting, an AI consulting practice for small and mid-sized businesses based in New York City, and SOCIAL, an iOS app in beta.
+
+## GWN Consulting
+
+- [GWN Consulting](https://gwnventures.com/consulting/): AI consulting and training for small and mid-sized businesses. "Hand AI the legwork. Keep the judgment."
+
+GWN Consulting gets your team set up on AI properly, on their real work, turning weeks into days and days into hours. It is not selling a product or a tool: it sets AI up for how a business works, trains the team on their own work, and lines up the incentives so people actually use it.
+
+Who it's for: owners, CEOs and COOs of small and mid-sized businesses (roughly 5 to 250 people) where a few people carry a lot of manual work, such as bids and quotes, purchase orders, invoices, month-end close, payroll checks, reports, board decks, research and onboarding.
+
+The problem it solves: AI hasn't been the magic pill. Whether a business has tried it or never got around to it, the real work usually still gets done by hand.
+- Nobody has shown the team the right way to use AI. There's a right way and a wrong way, and most people only learn the difference through months of trial and error.
+- Nobody has shown them how it fits their business: which tool, how to set it up, what to hand it, and how to check its work.
+- The work is spread across too many tools.
+- The team has no reason to change. If working faster means fewer billable hours or less credit, people won't do it. Training alone doesn't fix that.
+
+### How it works
+
+1. A free 30-minute intro call about how the team works and what's taking up its time.
+2. A plan and a quote within a few days: what would be set up, what it should save, and the options that fit.
+3. Setup with the team at the level that fits, with ongoing support for as long as the client wants it.
+
+### What we do
+
+- Level 1, Foundations: the right AI in the team's hands, and hands-on training on their own work.
+- Level 2, Workflows: Level 1, plus the full environment built around how the business works, the incentive plan, and custom workflows inside the tools it already uses.
+- Level 3, Custom tools: tools and software built for a need the AI setup can't cover. Priced by scope.
+- Ongoing support, after any level: more training, more setup, questions answered, and improvements over time.
+
+### Results
+
+- Produce distributor (~$10M revenue): 80–90% less time per RFP response for a non-technical COO, who now runs most of her work through AI.
+- PE-backed recruiting firm: 95%+ of ~70 recruiters using an AI matching tool every week, up from under half, in about a year. Placements from the tool went from about 2% to about 25%.
+- SOCIAL, our own app: 7× faster shipping after rebuilding the AI setup, with the same person and the same hours.
+
+### About Gait Nairn
+
+Gait Nairn is the founder of GWN Consulting. He has used AI nearly every day since 2023 and works with business owners to lead their AI transformation, from implementation through adoption. Before that he spent over three years as a consultant at Deloitte on transformation and strategy work for Fortune 500 companies. He holds a B.A. in Economics with Honors from Claremont McKenna College and is based in New York City.
+
+### Contact
+
+- Book a free 30-minute intro call: https://gwnventures.com/consulting/#contact
+- Email: gait@gwnventures.com
+
+## SOCIAL
+
+- [SOCIAL](https://gwnventures.com/social/): an iOS app built by Gait Nairn, now in beta.
