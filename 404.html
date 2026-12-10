@@ -5,25 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Page Not Found · GWN Ventures</title>
   <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F7F2E7">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/site.css">
 </head>
 <body>
-  <nav>
-    <a href="/" class="nav-logo">GWN Ventures</a>
-    <div class="nav-links">
-      <a href="/consulting">Consulting</a>
-      <a href="/social">SOCIAL</a>
-    </div>
-  </nav>
+  <div class="wrap">
+    <header class="nav">
+      <a class="logo" href="/"><span class="dot" aria-hidden="true">G</span>GWN<span class="word">Ventures</span></a>
+      <nav class="links" aria-label="Main">
+        <a href="/consulting/">Consulting</a>
+        <a href="/social/">SOCIAL</a>
+        <a class="cta" href="/consulting/#contact">Book a call</a>
+      </nav>
+    </header>
 
-  <main class="landing">
-    <h1>Page not found.</h1>
-    <div class="landing-buttons">
-      <a href="/" class="btn btn-primary">Home</a>
-    </div>
-  </main>
+    <main class="hero">
+      <p class="eyebrow">404</p>
+      <h1 class="h1">Page not <span class="t">found.</span></h1>
+      <div class="actions" style="margin-top:36px">
+        <a class="btn btn-f" href="/">Home <span aria-hidden="true">→</span></a>
+        <a class="btn btn-o" href="/consulting/">GWN Consulting</a>
+      </div>
+    </main>
+  </div>
 </body>
 </html>

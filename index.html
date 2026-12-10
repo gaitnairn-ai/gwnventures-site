@@ -4,28 +4,63 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>GWN Ventures</title>
-  <meta name="description" content="GWN Ventures is Gait Nairn's company: GWN Consulting, which sets up operations teams on AI, and SOCIAL, an iOS app.">
+  <meta name="description" content="GWN Ventures is Gait Nairn's company: GWN Consulting, which sets up small and mid-sized businesses on AI, and SOCIAL, an iOS app.">
   <link rel="canonical" href="https://gwnventures.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GWN Ventures">
+  <meta property="og:description" content="GWN Consulting, AI operations for small and mid-sized businesses, and SOCIAL, an iOS app.">
+  <meta property="og:url" content="https://gwnventures.com/">
+  <meta name="theme-color" content="#F7F2E7">
+  <script>document.documentElement.classList.add('js')</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/site.css">
 </head>
 <body>
-  <nav>
-    <a href="/" class="nav-logo">GWN Ventures</a>
-    <div class="nav-links">
-      <a href="/consulting">Consulting</a>
-      <a href="/social">SOCIAL</a>
-    </div>
-  </nav>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="nav">
+      <a class="logo" href="/" aria-current="page"><span class="dot" aria-hidden="true">G</span>GWN<span class="word">Ventures</span></a>
+      <nav class="links" aria-label="Main">
+        <a href="/consulting/">Consulting</a>
+        <a href="/social/">SOCIAL</a>
+        <a class="cta" href="/consulting/#contact">Book a call</a>
+      </nav>
+    </header>
 
-  <main class="landing">
-    <h1>Building great things.</h1>
-    <div class="landing-buttons">
-      <a href="/consulting" class="btn btn-primary">Consulting</a>
-      <a href="/social" class="btn btn-outline">SOCIAL</a>
-    </div>
-  </main>
+    <main id="main" class="hero">
+      <p class="eyebrow">GWN Ventures · New York City</p>
+      <h1 class="h1">Building <span class="hl">great</span> things.</h1>
+
+      <div class="ventures">
+        <a class="venture v-consult" href="/consulting/">
+          <div>
+            <p class="kicker tag">GWN Consulting</p>
+            <h2>Hand AI the legwork. Keep the judgment.</h2>
+          </div>
+          <div>
+            <p>AI operations for small and mid-sized businesses. Work that took days takes hours.</p>
+            <p class="go" style="margin-top:18px">See how it works <span aria-hidden="true">→</span></p>
+          </div>
+        </a>
+        <a class="venture v-social" href="/social/">
+          <div>
+            <p class="kicker">SOCIAL</p>
+            <h2>What social media was meant to be.</h2>
+          </div>
+          <div>
+            <p>No algorithms. No influencers. An iOS app, in beta.</p>
+            <p class="go" style="margin-top:18px">Join the beta <span aria-hidden="true">→</span></p>
+          </div>
+        </a>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <p>© 2026 GWN Ventures · New York City</p>
+      <nav aria-label="Footer"><a href="/consulting/">Consulting</a><a href="/social/">SOCIAL</a><a href="/about/">About</a></nav>
+    </footer>
+  </div>
 </body>
 </html>
