@@ -3,126 +3,203 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Consulting - GWN Ventures</title>
+  <title>GWN Consulting: AI operations for small and mid-sized businesses</title>
+  <meta name="description" content="Hand AI the legwork. Keep the judgment. We get your team set up on AI properly, on their real work, turning weeks into days and days into hours.">
+  <link rel="canonical" href="https://gwnventures.com/consulting/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GWN Consulting: Hand AI the legwork. Keep the judgment.">
+  <meta property="og:description" content="AI operations for small and mid-sized businesses. Work that took days takes hours, and your team keeps going without us.">
+  <meta property="og:url" content="https://gwnventures.com/consulting/">
+  <meta name="theme-color" content="#F7F2E7">
+  <script>document.documentElement.classList.add('js')</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/site.css">
 </head>
 <body>
-  <nav>
-    <a href="/" class="nav-logo">GWN Ventures</a>
-    <div class="nav-links">
-      <div class="nav-dropdown">
-        <a href="/consulting" class="active">Consulting</a>
-        <div class="dropdown-menu">
-          <a href="#services">What We Do</a>
-          <a href="#team">About</a>
-          <a href="#contact">Let's Talk</a>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="wrap">
+    <header class="nav">
+      <a class="logo" href="/consulting/" aria-current="page"><span class="dot" aria-hidden="true">G</span>GWN<span class="word">Consulting</span></a>
+      <nav class="links solo" aria-label="On this page">
+        <a href="#how">How it works</a>
+        <a href="#results">Results</a>
+        <a href="#about">About</a>
+        <a class="cta" href="#contact">Book a call</a>
+      </nav>
+    </header>
+  </div>
+
+  <main id="main">
+    <div class="wrap">
+      <!-- COPY: hero -->
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">AI operations for small and mid-sized businesses</p>
+        <h1 class="h1" id="hero-title">Hand AI the <span class="t">legwork.</span><br>Keep the <span class="hl">judgment.</span></h1>
+        <div class="hero-sub">
+          <p class="lede">We get <b>your team</b> set up on AI properly, on their real work, turning weeks into days and days into hours.</p>
+          <div class="actions">
+            <a class="btn btn-f" href="#contact">Book a 30-minute intro call <span aria-hidden="true">→</span></a>
+            <a class="btn btn-o" href="#how">How it works</a>
+          </div>
         </div>
-      </div>
-      <a href="/social">SOCIAL</a>
+
+        <!-- COPY: before / after (figures from Gait, 2026-12-10; bar widths are the after time as a share of before, in working hours) -->
+        <div class="ba" id="ba">
+          <div class="toggle" role="group" aria-label="Show the time each task took before or after">
+            <button type="button" aria-pressed="true" data-v="before">Before</button>
+            <button type="button" aria-pressed="false" data-v="after">After</button>
+          </div>
+          <ul class="cols">
+            <li style="--w:12.5%">
+              <div class="fig" aria-hidden="true"><span class="n">3</span><span class="u"><span class="b">days</span><span class="a">hours</span></span></div>
+              <p class="what">Preparing an RFP response<span class="sr-only">: 3 days before, 3 hours after</span></p>
+              <div class="bar" aria-hidden="true"><i></i></div>
+            </li>
+            <li style="--w:20%">
+              <div class="fig" aria-hidden="true"><span class="n">1</span><span class="u"><span class="b">week</span><span class="a">day</span></span></div>
+              <p class="what">Building an investment deck<span class="sr-only">: 1 week before, 1 day after</span></p>
+              <div class="bar" aria-hidden="true"><i></i></div>
+            </li>
+            <li style="--w:20%">
+              <div class="fig" aria-hidden="true"><span class="n">2</span><span class="u"><span class="b">weeks</span><span class="a">days</span></span></div>
+              <p class="what">Shipping an app feature<span class="sr-only">: 2 weeks before, 2 days after</span></p>
+              <div class="bar" aria-hidden="true"><i></i></div>
+            </li>
+          </ul>
+        </div>
+      </section>
     </div>
-  </nav>
 
-  <main class="consulting">
-    <section class="consulting-hero">
-      <h1>Let's move.</h1>
-    </section>
+    <!-- COPY: the repeat work -->
+    <div class="marquee" aria-hidden="true"><div>
+      <span>RFPs and quotes</span><i>✺</i><span>Purchase orders</span><i>✺</i><span>Invoices</span><i>✺</i><span>Month-end close</span><i>✺</i><span>Payroll checks</span><i>✺</i><span>Reports</span><i>✺</i><span>Board decks</span><i>✺</i><span>Research</span><i>✺</i><span>Onboarding</span><i>✺</i>
+      <span>RFPs and quotes</span><i>✺</i><span>Purchase orders</span><i>✺</i><span>Invoices</span><i>✺</i><span>Month-end close</span><i>✺</i><span>Payroll checks</span><i>✺</i><span>Reports</span><i>✺</i><span>Board decks</span><i>✺</i><span>Research</span><i>✺</i><span>Onboarding</span><i>✺</i>
+    </div></div>
 
-    <section class="consulting-services" id="services">
-      <h2>What We Do</h2>
-      <div class="services-list">
-        <div class="service-item">
-          <h3>Transactions & Investments</h3>
-          <p class="service-subtitle">Evaluating and executing deals.</p>
-          <ul>
-            <li>Commercial and operational due diligence</li>
-            <li>Investment evaluation and thesis development</li>
-            <li>Valuation analysis and deal preparation</li>
-            <li>PMO setup and transaction readiness</li>
-          </ul>
+    <div class="wrap">
+      <!-- COPY: the problem (positioning v1, "The problem") -->
+      <section class="sec" id="problem" aria-labelledby="problem-title">
+        <div class="prob-head reveal">
+          <h2 class="h2" id="problem-title">AI hasn't been the magic pill. <span class="t">Now it can be.</span></h2>
+          <p>Whether you've tried it or never got around to it, the result is usually the same: the real work still gets done by hand.</p>
         </div>
-        <div class="service-item">
-          <h3>Strategy & Operations</h3>
-          <p class="service-subtitle">Making the business better.</p>
-          <ul>
-            <li>Value creation and cost optimization</li>
-            <li>Operating model and organizational design</li>
-            <li>Transformation planning and change management</li>
-            <li>Program management and execution</li>
-          </ul>
-        </div>
-        <div class="service-item">
-          <h3>AI & Technology</h3>
-          <p class="service-subtitle">Building the future.</p>
-          <ul>
-            <li>AI-enabled workflow design and deployment</li>
-            <li>Technology strategy and digital roadmap</li>
-            <li>Alignment of technical execution to business objectives</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="consulting-team" id="team">
-      <h2>About</h2>
-      <div class="team-profile">
-        <div class="team-photo">
-          <img src="../images/gait-headshot.jpg" alt="Gait Nairn">
-        </div>
-        <div class="team-bio">
-          <h3>Gait Nairn</h3>
-          <p>
-            With over four years of experience in M&amp;A, investments, and corporate strategy, Gait has advised dozens of companies through their toughest challenges. He specializes in commercial and operational due diligence driving investment decisions, product strategy, and growth, as well as AI and digital transformation &mdash; identifying tens of millions in value creation opportunities for businesses of all sizes.
-          </p>
-          <p>
-            Today Gait leads strategy and transformation at a PE-backed portfolio company, where he sources and executes acquisitions and deploys AI-driven initiatives to improve operational performance. He is also an investment associate for a NYC-based family office, conducting diligence for early-stage venture capital investments.
-          </p>
-          <p>
-            Gait holds a B.A. in Economics with Honors from Claremont McKenna College and has passed the CFA Level 1.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section class="consulting-contact" id="contact">
-      <h2>Let's Talk</h2>
-      <form action="https://formspree.io/f/xzdylvye" method="POST" class="contact-form">
-        <div class="form-row">
-          <div class="form-group">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" required>
+        <div class="prob reveal">
+          <div class="prob-main">
+            <h3>Nobody has shown you how it fits your business.</h3>
+            <p>Which tool, how to set it up, what to hand it, and how to check its work.</p>
           </div>
-          <div class="form-group">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" required>
+          <ul class="prob-subs">
+            <li><h4>The work is spread across too many tools.</h4><p>Email, spreadsheets, the accounting system, the shared drive, and a person copying things between them.</p></li>
+            <li><h4>Your team has no reason to change.</h4><p>Habits are strong, and if working faster means fewer billable hours or less credit, people won't do it. Training alone doesn't fix that.</p></li>
+          </ul>
+        </div>
+        <div class="solve reveal">
+          <p>We're not selling a product or a tool.</p>
+          <p class="line">We're selling the <span>solution.</span></p>
+        </div>
+      </section>
+
+      <!-- COPY: how it works (offers v1: free intro call, plan and quote, then a level; no prices on the site) -->
+      <section class="sec" id="how" aria-labelledby="how-title">
+        <div class="sec-head reveal">
+          <h2 class="h2" id="how-title">How it <span class="t">works.</span></h2>
+          <a class="btn btn-f" href="#contact">Book a free intro call <span aria-hidden="true">→</span></a>
+        </div>
+        <ol class="flow">
+          <li class="reveal"><p class="num" aria-hidden="true">1</p><h3>A free 30-minute intro call</h3><p>Tell us how your team works and what's taking up your time. No strings attached.</p></li>
+          <li class="reveal"><p class="num" aria-hidden="true">2</p><h3>A plan and a quote</h3><p>Within a few days: what we'd set up, what it should save, and the options right for your business.</p></li>
+          <li class="reveal"><p class="num" aria-hidden="true">3</p><h3>We set it up with your team</h3><p>At the level that fits, with ongoing support for as long as you want it.</p></li>
+        </ol>
+        <div class="reveal">
+          <div class="pk-h"><h3>What we do</h3></div>
+          <ul class="pks">
+            <li class="pk"><p class="lv">Level 1</p><h4>Foundations</h4><p>The right AI in your team's hands, and hands-on training on their own work. What most businesses need first, for one executive or a whole office team.</p></li>
+            <li class="pk"><p class="lv">Level 2</p><h4>Workflows</h4><p>Level 1, plus the full environment built around how you work, the incentive plan, and custom workflows inside the tools you already use.</p></li>
+            <li class="pk"><p class="lv">Level 3</p><h4>Custom tools</h4><p>Tools and software built for a need the AI setup can't cover. Priced by scope.</p></li>
+            <li class="pk"><p class="lv">After any level</p><h4>Ongoing support</h4><p>More training, more setup, questions answered, and improvements as you go.</p></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- COPY: results (anonymized; every number traces to the experience files) -->
+      <section class="sec" id="results" aria-labelledby="results-title">
+        <div class="sec-head reveal">
+          <h2 class="h2" id="results-title">Results.</h2>
+          <p>What changes when a team's AI setup is right.</p>
+        </div>
+        <ul class="cards">
+          <li class="card reveal">
+            <div>
+              <p class="who">Produce distributor, ~$10M</p>
+              <p class="big">80–90%</p>
+              <p class="stat">less time per RFP response for a non-technical COO.</p>
+            </div>
+            <p class="how">She doubted AI would help. We started from her real week and set AI up properly; now she runs most of her work through it. A new pay plan gave her hourly office staff a reason to use it too.</p>
+          </li>
+          <li class="card reveal">
+            <div>
+              <p class="who">PE-backed recruiting firm</p>
+              <p class="big">95%+</p>
+              <p class="stat">of ~70 recruiters using an AI matching tool every week, up from under half, in about a year.</p>
+            </div>
+            <p class="how">Every recruiter was interviewed, the tool was fixed, and recruiters saw how it fed their commission. Placements from the tool went from about 2% to about 25%.</p>
+          </li>
+          <li class="card reveal">
+            <div>
+              <p class="who">SOCIAL, our own app</p>
+              <p class="big">7×</p>
+              <p class="stat">faster shipping after rebuilding the AI setup. Same person, same hours.</p>
+            </div>
+            <p class="how">A full iOS app, built and run in beta by one person, part-time: work that typically takes an engineering team at least a year and hundreds of thousands of dollars.</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- COPY: about -->
+      <section class="sec" id="about" aria-labelledby="about-title">
+        <div class="about">
+          <div class="portrait reveal"><img src="/images/gait-portrait.jpg" width="720" height="781" alt="Gait Nairn" loading="lazy" decoding="async"></div>
+          <div class="bio reveal">
+            <p class="eyebrow">About</p>
+            <h2 class="h2" id="about-title">Gait Nairn</h2>
+            <p class="role">Founder, GWN Consulting</p>
+            <p>Gait has used AI nearly every day since 2023, in every part of his work. Today he works with business owners to lead their AI transformation, from implementation through adoption. He has seen what AI can really do when it's set up properly, and has made it his mission to share what he's learned.</p>
+            <p>Before that he spent over three years as a consultant at Deloitte, on transformation and strategy work for Fortune 500 companies. He worked directly with senior executives and learned how change works best at companies of every stage and size.</p>
+            <p>In his free time he's building SOCIAL, his own iOS app now in beta, and spends as much time outdoors as he can.</p>
+            <p>Originally from Northern California, Gait holds a B.A. in Economics with Honors from Claremont McKenna College and is based in New York City.</p>
           </div>
         </div>
-        <div class="form-group">
-          <label for="company">Company</label>
-          <input type="text" id="company" name="company">
+      </section>
+
+      <!-- Contact: posts to Formspree (same form id and field names as before) -->
+      <section class="contact reveal" id="contact" aria-labelledby="contact-title">
+        <div>
+          <h2 class="h2" id="contact-title">Book a 30&#8209;minute <span class="t">intro call.</span></h2>
+          <p class="note">Tell us how your team works and what's taking up your time. We'll get back to you to find a time.</p>
         </div>
-        <div class="form-group">
-          <label for="message">How can we help?</label>
-          <textarea id="message" name="message" rows="5" required></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary">Send Message</button>
-      </form>
-    </section>
+        <form class="form" action="https://formspree.io/f/xzdylvye" method="POST">
+          <div class="row2">
+            <div class="field"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" required></div>
+            <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+          </div>
+          <div class="field"><label for="company">Company</label><input type="text" id="company" name="company" autocomplete="organization"></div>
+          <div class="field"><label for="message">What's taking up your team's time?</label><textarea id="message" name="message" rows="5" required></textarea></div>
+          <button type="submit" class="btn">Send <span aria-hidden="true">→</span></button>
+        </form>
+      </section>
+    </div>
   </main>
-  <script>
-    (function() {
-      var dropdown = document.querySelector('.nav-dropdown');
-      var menu = dropdown.querySelector('.dropdown-menu');
-      var timer;
-      function show() { clearTimeout(timer); menu.classList.add('open'); }
-      function hide() { timer = setTimeout(function() { menu.classList.remove('open'); }, 100); }
-      dropdown.addEventListener('mouseenter', show);
-      dropdown.addEventListener('mouseleave', hide);
-      menu.addEventListener('mouseenter', show);
-      menu.addEventListener('mouseleave', hide);
-    })();
-  </script>
+
+  <div class="wrap">
+    <footer class="foot">
+      <p>© 2026 GWN Consulting · New York City</p>
+      <nav aria-label="Footer"><a href="#how">How it works</a><a href="#results">Results</a><a href="#contact">Book a call</a></nav>
+    </footer>
+  </div>
+
+  <script src="/site.js" defer></script>
 </body>
 </html>
