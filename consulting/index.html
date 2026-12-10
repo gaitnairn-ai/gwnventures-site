@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/site.css">
+  <link rel="stylesheet" href="/site.css?v=4">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -193,8 +193,16 @@
           </div>
           <div class="field"><label for="company">Company</label><input type="text" id="company" name="company" autocomplete="organization"></div>
           <div class="field"><label for="message">What's taking up your team's time?</label><textarea id="message" name="message" rows="5" required></textarea></div>
-          <button type="submit" class="btn">Send <span aria-hidden="true">→</span></button>
+          <p class="form-err" id="form-err" role="alert" hidden></p>
+          <button type="submit" class="btn"><span class="lbl">Send</span> <span aria-hidden="true">→</span></button>
         </form>
+        <!-- Shown in place of the form once Formspree accepts it (site.js). Without JavaScript the form posts to Formspree's own page instead. -->
+        <div class="sent" id="sent" tabindex="-1" hidden>
+          <p class="tick" aria-hidden="true">✓</p>
+          <h3>Thanks. Your message is in.</h3>
+          <p>We'll get back to you shortly to find a time for your 30-minute intro call.</p>
+          <a class="btn" href="#how">See how it works <span aria-hidden="true">→</span></a>
+        </div>
       </section>
     </div>
   </main>
@@ -206,6 +214,6 @@
     </footer>
   </div>
 
-  <script src="/site.js" defer></script>
+  <script src="/site.js?v=4" defer></script>
 </body>
 </html>

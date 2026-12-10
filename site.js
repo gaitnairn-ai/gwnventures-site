@@ -15,6 +15,42 @@
     items.forEach(function (el, i) { el.style.transitionDelay = (i % 4) * 80 + 'ms'; io.observe(el); });
   }
 
+  // Contact form: send to Formspree in the background and show the thank-you
+  // here, instead of leaving the site. Without fetch it posts the normal way.
+  var form = document.querySelector('form.form');
+  var sent = document.getElementById('sent');
+  if (form && sent && window.fetch && window.FormData) {
+    var err = document.getElementById('form-err');
+    var btn = form.querySelector('button[type="submit"]');
+    var lbl = btn.querySelector('.lbl');
+    var fail = function (msg) {
+      err.textContent = (msg || 'Something went wrong and your message wasn’t sent.') +
+        ' Please try again, or email gait@gwnventures.com.';
+      err.hidden = false;
+      btn.disabled = false;
+      lbl.textContent = 'Send';
+    };
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      err.hidden = true;
+      btn.disabled = true;
+      lbl.textContent = 'Sending…';
+      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+        .then(function (r) {
+          if (r.ok) {
+            form.hidden = true;
+            sent.hidden = false;
+            sent.focus();
+            return;
+          }
+          return r.json().then(function (d) {
+            fail(d && d.errors && d.errors.length ? 'Your message wasn\u2019t sent (' + d.errors.map(function (x) { return (x.field ? x.field + ' ' : '') + x.message; }).join('; ') + ').' : '');
+          }, function () { fail(); });
+        })
+        .catch(function () { fail(); });
+    });
+  }
+
   // Before / after switch: plays on its own until someone clicks it.
   var ba = document.getElementById('ba');
   if (!ba) return;
