@@ -4,40 +4,39 @@
 
 ## GWN Consulting
 
-- [GWN Consulting](https://gwnventures.com/consulting/): AI consulting and training for small and mid-sized businesses. "Hand AI the legwork. Keep the judgment."
+- [GWN Consulting](https://gwnventures.com/consulting/): AI operations for small and mid-sized businesses. "Hand AI the legwork."
 
-GWN Consulting gets your team set up on AI properly, on their real work, turning weeks into days and days into hours. It is not selling a product or a tool: it sets AI up for how a business works, trains the team on their own work, and lines up the incentives so people actually use it.
+Despite there being more AI tools than ever before, many businesses have not seen the benefit that others have claimed. GWN Consulting helps a team pick the right tools for how it works, set them up properly, and learn how to use them on the real work it does today.
 
-Who it's for: owners, CEOs and COOs of small and mid-sized businesses (roughly 5 to 250 people) where a few people carry a lot of manual work, such as bids and quotes, purchase orders, invoices, month-end close, payroll checks, reports, board decks, research and onboarding.
+Who it's for: owners and operations leaders of small and mid-sized businesses with repeat work such as invoicing, accounts receivable, bookkeeping, month-end close, expense reports, payroll, onboarding, scheduling, customer emails, quotes and proposals, purchase orders, contracts, reporting and research.
 
-The problem it solves: AI hasn't been the magic pill. Whether a business has tried it or never got around to it, the real work usually still gets done by hand.
-- Nobody has shown the team the right way to use AI. There's a right way and a wrong way, and most people only learn the difference through months of trial and error.
-- Nobody has shown them how it fits their business: which tool, how to set it up, what to hand it, and how to check its work.
-- The work is spread across too many tools.
-- The team has no reason to change. If working faster means fewer billable hours or less credit, people won't do it. Training alone doesn't fix that.
+What gets in the way:
+- Nobody has shown them how AI fits their business: which tool is right, how to set it up, what it can actually do, and how to trust it.
+- No one has time to figure it out. Testing tools, setting them up and teaching the team turns into a second job.
+- Old habits die hard, even when a change could save hours a day.
 
 ### How it works
 
-1. A free 30-minute intro call about how the team works and what's taking up its time.
-2. A plan and a quote within a few days: what would be set up, what it should save, and the options that fit.
-3. Setup with the team at the level that fits, with ongoing support for as long as the client wants it.
+1. A free 30-minute intro call about how the team works and what's taking up the most of its time. If GWN Consulting can help, the next step follows; if not, it tries to refer the business to someone who can.
+2. A plan and a quote: a custom plan, what it can save, with options and transparent pricing.
+3. The work starts: training, setup, or custom environments, whatever the business needs.
 
 ### What we do
 
-- Level 1, Foundations: the right AI in the team's hands, and hands-on training on their own work.
-- Level 2, Workflows: Level 1, plus the full environment built around how the business works, the incentive plan, and custom workflows inside the tools it already uses.
-- Level 3, Custom tools: tools and software built for a need the AI setup can't cover. Priced by scope.
-- Ongoing support, after any level: more training, more setup, questions answered, and improvements over time.
+- Level 1, Assessment: which AI tools are right for the business, and what they could save.
+- Level 2, Training and setup: the AI tools and environment set up in the best way for the business, and the team taught how to use AI properly.
+- Level 3, Custom tools: bespoke solutions for the team's needs, if the basics don't cover it.
 
 ### Results
 
-- Produce distributor (~$10M revenue): 80–90% less time per RFP response for a non-technical COO, who now runs most of her work through AI.
-- PE-backed recruiting firm: 95%+ of ~70 recruiters using an AI matching tool every week, up from under half, in about a year. Placements from the tool went from about 2% to about 25%.
-- SOCIAL, our own app: 7× faster shipping after rebuilding the AI setup, with the same person and the same hours.
+- Before and after examples: preparing an RFP response went from 3 days to 3 hours; building an investment deck from 1 week to 1 day; shipping an app feature from 2 weeks to 2 days.
+- Produce distributor (~$10M revenue): 80–90% less time per RFP for a non-technical COO.
+- Private-equity-owned recruiting firm: 95%+ of recruiters using AI tools every week, up from under half, in about a year.
+- Mobile app development: 7× faster development. Work that typically would take an engineering team at least a year is built and run by one part-time founder.
 
 ### About Gait Nairn
 
-Gait Nairn is the founder of GWN Consulting. He has used AI nearly every day since 2023 and works with business owners to lead their AI transformation, from implementation through adoption. Before that he spent over three years as a consultant at Deloitte on transformation and strategy work for Fortune 500 companies. He holds a B.A. in Economics with Honors from Claremont McKenna College and is based in New York City.
+Gait Nairn is the founder of GWN Consulting. He brings years of experience leading AI transformation at some of the world's largest companies, and is an active investor in venture startups in the AI space. Before that he spent over three years at Deloitte Consulting on M&A strategy and transformation for Fortune 100 companies. He graduated with honors in Economics from Claremont McKenna College and is based in New York City.
 
 ### Contact
 
