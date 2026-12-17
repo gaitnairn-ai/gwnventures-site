@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>SOCIAL</title>
+  <!-- SPIKE (spike/phase-j-link-page, do not merge): a link page names its maker and group once
+       its read answers, and search engines that run scripts would index a link posted in public. -->
+  <meta name="robots" content="noindex">
   <!--
     phase-hk-punch (screen download-page, items 25 and 20b; brief question 4 (A) drawn, the founder
     preferring (B) if it can be done; question 7 as the founder answered it, 2026-11-13). The proposed site/social/invite/index.html for the website repository.
@@ -35,11 +38,17 @@
       --space-xs: 4px;  --space-sm: 8px;  --space-md: 12px; --space-base: 16px;
       --space-lg: 20px; --space-xl: 24px; --space-xxl: 32px; --space-xxxl: 40px;
       --radius-md: 12px;
+      --surface: #F8F9FA;         /* colors.surface: the code's field */
+      --border: #E5E5EA;          /* colors.border */
+      --step: 24px;               /* the step number's circle (spacing.xl) */
       --avatar-small: 36px;       /* layout.avatarSmall: the mark */
       --column: 360px;            /* POLAROID_WIDTH: the page's column, a print's width */
     }
-    html.is-card, html.is-card body { background: var(--background); }
-    html.is-card body { margin: 0; }
+    html.is-card, html.is-card body, html.is-link, html.is-link body { background: var(--background); }
+    html.is-card body, html.is-link body { margin: 0; }
+    /* SPIKE: the group link's view (an 8-character code), beside the card's and today's invite's. */
+    html:not(.is-link) .link-page { display: none; }
+    html.is-link .card-page:not(.link-page) { display: none; }
     .invite-view { display: none; }
     html.is-invite .invite-view { display: block; }
     html.is-invite .card-page { display: none; }
@@ -138,6 +147,69 @@
       font-size: 12px;            /* sizes.caption */
     }
     .card-page .foot a { color: var(--text-secondary); text-decoration: none; }
+
+    /*
+      SPIKE (spike/phase-j-link-page, do not merge): the link page for Phase J's one kind of link.
+      Who invited you and to what, who you become friends with, then the two steps of the beta's
+      install path (TestFlight, then the link again or the code). Every line in the ink.
+    */
+    .link-page h1 { overflow-wrap: anywhere; }
+    .link-page [hidden] { display: none !important; } /* the steps are flex; hidden must win */
+    .link-page .steps {
+      list-style: none;
+      margin: var(--space-xxl) 0 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xl);
+    }
+    .link-page .step { display: flex; gap: var(--space-md); align-items: flex-start; }
+    .link-page .step-n {
+      flex: none;
+      width: var(--step);
+      height: var(--step);
+      border-radius: 50%;
+      background: var(--button-primary);
+      color: var(--button-text);
+      font-size: 14px;            /* sizes.secondary */
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .link-page .step-body { flex: 1; min-width: 0; }
+    .link-page .step-body p { margin: 0; font-size: 17px; line-height: 23px; }
+    .link-page .step-body .download { margin-top: var(--space-md); }
+    .link-page .code-row { margin-top: var(--space-md); display: flex; gap: var(--space-md); }
+    .link-page .code {
+      flex: 1;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      font: 600 20px/1 ui-monospace, "SF Mono", Menlo, monospace;
+      letter-spacing: 3px;
+      user-select: all;
+      -webkit-user-select: all;
+    }
+    .link-page .copy {
+      flex: none;
+      height: 50px;
+      padding: 0 var(--space-lg);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--button-primary);
+      background: var(--background);
+      color: var(--text-primary);
+      font: inherit;
+      font-size: 17px;
+      font-weight: 600;
+    }
+    .link-page .copy:focus-visible { outline: 2px solid var(--text-primary); outline-offset: 2px; }
+    .link-page .until { margin: var(--space-xl) 0 0; font-size: 14px; line-height: 20px; }
+    .link-page .actions { margin-top: var(--space-xl); }
   </style>
   <script>
     // Which link this is, decided before anything draws. A card's code is exactly 22 URL-safe
@@ -156,6 +228,16 @@
         document.addEventListener('DOMContentLoaded', function () {
           document.getElementById('card-open').href = open;
         });
+        return;
+      }
+
+      // SPIKE (spike/phase-j-link-page, do not merge): Phase J's link carries an 8-character code
+      // from an alphabet without look-alikes (no 0, O, 1, I, L); today's invites are 6 hex
+      // characters, so the two never collide and today's view below is unchanged.
+      var linkCode = code ? code.trim().toUpperCase() : '';
+      if (/^[23456789ABCDEFGHJKMNPQRSTUVWXYZ]{8}$/.test(linkCode)) {
+        document.documentElement.className = 'is-link';
+        linkPage(linkCode);
         return;
       }
 
@@ -186,6 +268,101 @@
           });
         });
       });
+
+      // ---- SPIKE: the link page ------------------------------------------------------------
+      // Where the page reads a link: `get_link_page(p_code)`, the one call a signed-out caller
+      // may make (the spike's migration). The local stack when served from this Mac; production's
+      // project URL and publishable key are set at the founder's deploy, and until then the page
+      // skips the read and shows the install path alone.
+      function linkApi() {
+        var host = window.location.hostname;
+        if (host === 'localhost' || host === '127.0.0.1') {
+          // The local stack's standard demo key (public; the same in every local Supabase).
+          return {
+            url: 'http://127.0.0.1:54321',
+            key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0'
+          };
+        }
+        var production = { url: '', key: '' }; // set at deploy
+        return production.url ? production : null;
+      }
+
+      // One POST, 5 seconds at most; any failure reads as no answer (the poor-network lens: the
+      // install path never waits on the read).
+      function readLink(api, linkCode) {
+        var ctrl = window.AbortController ? new AbortController() : null;
+        var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 5000);
+        var headers = { 'Content-Type': 'application/json', apikey: api.key };
+        if (api.key.indexOf('sb_') !== 0) headers.Authorization = 'Bearer ' + api.key;
+        return fetch(api.url + '/rest/v1/rpc/get_link_page', {
+          method: 'POST',
+          headers: headers,
+          body: JSON.stringify({ p_code: linkCode }),
+          signal: ctrl ? ctrl.signal : undefined
+        })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .catch(function () { return null; })
+          .then(function (answer) { clearTimeout(timer); return answer; });
+      }
+
+      function firstName(name) { return String(name).trim().split(/\s+/)[0]; }
+
+      function linkPage(linkCode) {
+        var link = 'https://gwnventures.com/social/invite/?code=' + linkCode;
+        var api = linkApi();
+        var answer = api ? readLink(api, linkCode) : Promise.resolve(null);
+        var el = function (id) { return document.getElementById(id); };
+
+        document.addEventListener('DOMContentLoaded', function () {
+          el('link-code').textContent = linkCode;
+          el('link-open').href = 'social://social/invite/?code=' + linkCode;
+          // "Get SOCIAL" also copies the link, so the app's Paste button finds it after the install.
+          el('link-get').addEventListener('click', function () {
+            if (navigator.clipboard) navigator.clipboard.writeText(link).catch(function () {});
+          });
+          el('link-copy').addEventListener('click', function () {
+            var btn = this;
+            if (!navigator.clipboard) return;
+            navigator.clipboard.writeText(linkCode).then(function () {
+              btn.textContent = 'Copied';
+              setTimeout(function () { btn.textContent = 'Copy'; }, 2000);
+            }).catch(function () {});
+          });
+
+          answer.then(function (a) {
+            // No answer (no endpoint yet, offline, slow): the generic invite and the install path.
+            if (!a || typeof a !== 'object') return;
+            if (a.status !== 'open' || !a.inviter) {
+              el('link-title').textContent = 'This invite has closed';
+              el('link-friends').textContent =
+                'An invite stays open for 14 days and up to 15 people. Ask whoever sent it for a new one.';
+              el('link-friends').hidden = false;
+              el('link-why').hidden = true;
+              el('link-steps').hidden = true;
+              el('link-open').hidden = true;
+              return;
+            }
+            var joined = Array.isArray(a.joined) ? a.joined : [];
+            var group = a.group && typeof a.group === 'object' ? a.group : null;
+            var to = group ? (group.name || 'a group') : 'SOCIAL';
+            var where = group ? (group.name ? ' joins ' + group.name : ' joins the group') : ' joins';
+            var people = [firstName(a.inviter)].concat(joined);
+            el('link-title').textContent = a.inviter + ' invited you to ' + to;
+            el('link-friends').textContent = "You'll be friends with " + people.join(', ') +
+              (joined.length ? ' and everyone else who' : ' and everyone who') + where +
+              ' through this link.';
+            el('link-friends').hidden = false;
+            if (a.open_until) {
+              var until = new Date(a.open_until);
+              if (!isNaN(until.getTime())) {
+                el('link-until').textContent = 'Open until ' + until.toLocaleDateString('en-US',
+                  { weekday: 'long', month: 'long', day: 'numeric' }) + '.';
+                el('link-until').hidden = false;
+              }
+            }
+          });
+        });
+      }
     })();
   </script>
 </head>
@@ -203,6 +380,48 @@
              Store listing (one href to change). Question 18 in the spec's index. -->
         <a class="download" href="https://testflight.apple.com/join/XYrDszEH">Download SOCIAL</a>
         <a id="card-open" class="open" href="social://social/invite/">Open in SOCIAL</a>
+      </div>
+    </div>
+    <nav class="foot" aria-label="About this page">
+      <a href="/social/privacy/">Privacy</a>
+      <a href="/social/terms/">Terms</a>
+      <a href="/">gwnventures.com</a>
+    </nav>
+  </main>
+
+  <!-- SPIKE (spike/phase-j-link-page, do not merge): the link page. The words before the read
+       answers are the generic invite, so a slow or failed read still shows the install path. -->
+  <main class="card-page link-page" aria-live="polite">
+    <div class="column">
+      <div class="mark">
+        <img src="/images/social-icon.png" alt="" width="36" height="36">
+        <span>SOCIAL</span>
+      </div>
+      <h1 id="link-title">You're invited to SOCIAL</h1>
+      <p id="link-friends" class="why" hidden></p>
+      <p id="link-why" class="why">SOCIAL is the place for sharing moments with the people that matter.</p>
+      <ol id="link-steps" class="steps">
+        <li class="step">
+          <span class="step-n" aria-hidden="true">1</span>
+          <div class="step-body">
+            <p>Get SOCIAL. It's in beta on TestFlight.</p>
+            <a id="link-get" class="download" href="https://testflight.apple.com/join/XYrDszEH">Get SOCIAL on TestFlight</a>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-n" aria-hidden="true">2</span>
+          <div class="step-body">
+            <p>Open SOCIAL and tap this link again, or paste your code.</p>
+            <div class="code-row">
+              <span id="link-code" class="code"></span>
+              <button id="link-copy" class="copy" type="button">Copy</button>
+            </div>
+          </div>
+        </li>
+      </ol>
+      <p id="link-until" class="until" hidden></p>
+      <div class="actions">
+        <a id="link-open" class="open" href="social://social/invite/">Already have SOCIAL? Open it</a>
       </div>
     </div>
     <nav class="foot" aria-label="About this page">
