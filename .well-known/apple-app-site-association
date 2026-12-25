@@ -6,6 +6,12 @@
         "components": [
           { "/": "/social/invite/*" }
         ]
+      },
+      {
+        "appIDs": ["F7S7WTHWNW.com.gwnventures.social.dev"],
+        "components": [
+          { "/": "/social/dev/invite/*" }
+        ]
       }
     ]
   }
